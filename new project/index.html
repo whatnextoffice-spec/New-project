@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Prabha Agencies – Supplying top-grade construction materials & building solutions in and around Guduvanchery. Premium cement, steel, bricks, and full construction services." />
+  <title>Prabha Agencies – Build With Confidence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 35L20 10L35 35H5Z" fill="#fff" opacity="0.9"/>
+            <rect x="14" y="22" width="12" height="13" fill="#1565C0"/>
+            <rect x="17" y="22" width="6" height="8" fill="#fff" opacity="0.6"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-main">Prabha Agencies</span>
+          <span class="logo-sub">Construction Excellence</span>
+        </div>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#dealers" class="nav-link">Dealers</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><button class="btn-admin-login" id="adminLoginBtn" onclick="openAdminLogin()">🔐 Admin Login</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <div class="hero-parallax" id="heroParallax"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content fade-up">
+      <div class="hero-badge">🏗️ Guduvanchery's Trusted Builder</div>
+      <h1 class="hero-title">Build With Confidence.<br /><span class="hero-gradient">Create with Quality.</span></h1>
+      <p class="hero-tagline">Supplying top-grade construction materials &amp; building solutions in and around Guduvanchery.</p>
+      <p class="hero-desc">At Prabha Agencies we don't just deliver materials—we deliver trust. From durable cement, steel &amp; bricks to comprehensive construction &amp; renovation services, we ensure your project stands strong, looks great, and stays within budget. Whether you're building a new home, remodelling interiors, or sourcing raw materials, count on us for quality, transparency, and timely delivery.</p>
+      <div class="hero-highlights">
+        <div class="highlight-item"><span class="hl-icon">✅</span><span>Premium building materials sourced from trusted brands</span></div>
+        <div class="highlight-item"><span class="hl-icon">✅</span><span>Full-service construction &amp; interior design support</span></div>
+        <div class="highlight-item"><span class="hl-icon">✅</span><span>Transparent pricing &amp; free project estimates</span></div>
+        <div class="highlight-item"><span class="hl-icon">✅</span><span>Local delivery across Guduvanchery and neighbouring areas</span></div>
+        <div class="highlight-item"><span class="hl-icon">✅</span><span>Expert advice for every step — from foundation to finishing</span></div>
+      </div>
+      <div class="hero-btns">
+        <a href="#services" class="btn btn-primary" id="browseProductsBtn">Browse Products</a>
+        <a href="#contact" class="btn btn-secondary" id="requestQuoteHeroBtn">Request Free Quote</a>
+        <a href="#projects" class="btn btn-outline" id="viewProjectsBtn">View Our Projects</a>
+      </div>
+    </div>
+    <div class="hero-stats fade-up">
+      <div class="stat-card"><span class="stat-number">150+</span><span class="stat-label">Projects Completed</span></div>
+      <div class="stat-card"><span class="stat-number">10+</span><span class="stat-label">Years Experience</span></div>
+      <div class="stat-card"><span class="stat-number">500+</span><span class="stat-label">Happy Clients</span></div>
+      <div class="stat-card"><span class="stat-number">24/7</span><span class="stat-label">Support Available</span></div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">Our Story</span>
+        <h2 class="section-title">Who We Are</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-block fade-left">
+          <div class="about-img-wrapper">
+            <img src="images/shop.jpg" alt="Prabha Agencies Store Front – 91 GST Road Guduvanchery" class="about-img" onerror="this.src='https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80'" />
+            <div class="about-img-badge">
+              <span class="badge-year">Est.</span>
+              <span class="badge-num">2010</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content fade-right">
+          <p class="about-intro">Founded in Guduvanchery, Prabha Agencies is your neighbourhood partner in construction excellence. We believe strong buildings begin with strong foundations — in material quality, in planning, and in client relationships.</p>
+          <p class="about-sub">Over the years, we've helped homeowners, contractors, and developers by:</p>
+          <ul class="about-list">
+            <li><span class="list-icon">🧱</span>Supplying high-quality materials like cement, steel, bricks, blocks, sand, plumbing &amp; electrical supplies</li>
+            <li><span class="list-icon">🏗️</span>Delivering full construction and renovation services with skilled craftsmanship</li>
+            <li><span class="list-icon">🎨</span>Designing interiors that blend function with beauty</li>
+          </ul>
+          <p class="about-mission">Our mission is simple: to build integrity, deliver value, and ensure every client feels confident in their investment.</p>
+          <div class="about-values">
+            <div class="value-chip">🤝 Trust</div>
+            <div class="value-chip">⚡ Quality</div>
+            <div class="value-chip">📦 Delivery</div>
+            <div class="value-chip">💡 Innovation</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DEALERS SECTION ========== -->
+  <section class="section dealers-section" id="dealers">
+    <div class="dealers-parallax"></div>
+    <div class="dealers-overlay"></div>
+    <div class="container dealers-content">
+      <div class="section-header fade-up">
+        <span class="section-tag light">Authorized Partners</span>
+        <h2 class="section-title light">Our Dealers</h2>
+        <div class="section-divider light"></div>
+      </div>
+      <p class="dealers-desc fade-up">Authorized dealer of <strong>Chettinad Cement</strong>, <strong>UltraTech</strong>, <strong>Agni Steel</strong>…</p>
+      <div class="dealers-grid fade-up">
+        <div class="dealer-card">
+          <div class="dealer-logo">
+            <svg viewBox="0 0 80 40" fill="none"><text x="5" y="28" font-size="14" font-weight="bold" fill="#1565C0">Chettinad</text><text x="5" y="40" font-size="11" fill="#0288D1">Cement</text></svg>
+          </div>
+          <p>Premium quality cement trusted by builders across South India</p>
+        </div>
+        <div class="dealer-card">
+          <div class="dealer-logo">
+            <svg viewBox="0 0 80 40" fill="none"><text x="2" y="28" font-size="14" font-weight="bold" fill="#1565C0">UltraTech</text><text x="10" y="40" font-size="11" fill="#0288D1">Cement</text></svg>
+          </div>
+          <p>India's leading cement brand for superior construction strength</p>
+        </div>
+        <div class="dealer-card">
+          <div class="dealer-logo">
+            <svg viewBox="0 0 80 40" fill="none"><text x="12" y="28" font-size="16" font-weight="bold" fill="#1565C0">Agni</text><text x="16" y="40" font-size="11" fill="#0288D1">Steel</text></svg>
+          </div>
+          <p>High-tensile steel reinforcements for safe and durable structures</p>
+        </div>
+        <div class="dealer-card">
+          <div class="dealer-logo">
+            <svg viewBox="0 0 80 40" fill="none"><text x="5" y="28" font-size="13" font-weight="bold" fill="#1565C0">Premium</text><text x="8" y="40" font-size="11" fill="#0288D1">Materials</text></svg>
+          </div>
+          <p>Wide range of building materials from leading national brands</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">What We Offer</span>
+        <h2 class="section-title">Our Services</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-up" style="--delay: 0s">
+          <div class="service-icon-wrap">
+            <div class="service-icon">🧱</div>
+          </div>
+          <h3 class="service-title">Construction Materials Supply</h3>
+          <p class="service-desc">Cement, steel, bricks, blocks, sand, and all essential building materials sourced from premium brands, delivered to your doorstep across Guduvanchery.</p>
+          <div class="service-tag">Materials</div>
+        </div>
+        <div class="service-card fade-up" style="--delay: 0.1s">
+          <div class="service-icon-wrap">
+            <div class="service-icon">🏗️</div>
+          </div>
+          <h3 class="service-title">Contracting &amp; Construction</h3>
+          <p class="service-desc">End-to-end construction services with skilled professionals. From foundation to structure, we handle your project with precision and care.</p>
+          <div class="service-tag">Construction</div>
+        </div>
+        <div class="service-card fade-up" style="--delay: 0.2s">
+          <div class="service-icon-wrap">
+            <div class="service-icon">🎨</div>
+          </div>
+          <h3 class="service-title">Interior Design &amp; Finishing</h3>
+          <p class="service-desc">Transform your space with expert interior design that blends aesthetics with functionality. Premium finishes that make your home beautiful.</p>
+          <div class="service-tag">Design</div>
+        </div>
+        <div class="service-card fade-up" style="--delay: 0.3s">
+          <div class="service-icon-wrap">
+            <div class="service-icon">🔧</div>
+          </div>
+          <h3 class="service-title">Renovation &amp; Remodeling</h3>
+          <p class="service-desc">Breathe new life into existing spaces. Our renovation experts modernize your home or commercial space with minimal disruption.</p>
+          <div class="service-tag">Renovation</div>
+        </div>
+        <div class="service-card fade-up" style="--delay: 0.4s">
+          <div class="service-icon-wrap">
+            <div class="service-icon">📊</div>
+          </div>
+          <h3 class="service-title">Cost Estimation &amp; Consultation</h3>
+          <p class="service-desc">Get accurate project estimates and expert consultation for free. We help you plan smarter, budget better, and build with confidence.</p>
+          <div class="service-tag">Consultation</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Our Projects</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Completed Projects -->
+      <div class="projects-sub-header fade-up">
+        <h3 class="projects-sub-title"><span class="dot completed"></span> Completed Projects</h3>
+      </div>
+      <div class="projects-grid" id="completedProjectsGrid">
+        <div class="project-card fade-up">
+          <div class="project-img-wrap">
+            <img src="images/villa.jpg" alt="Villa Madampakkam – Elegant 3BHK" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80'" />
+            <div class="project-overlay">
+              <span class="project-status-badge completed-badge">✅ Completed</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h4 class="project-title">Villa, Madampakkam</h4>
+            <p class="project-desc">Elegant 3BHK completed with premium finishes</p>
+            <div class="project-tags"><span class="ptag">Residential</span><span class="ptag">3BHK</span></div>
+          </div>
+        </div>
+        <div class="project-card fade-up">
+          <div class="project-img-wrap">
+            <img src="images/residential.jpg" alt="Residential Complex – Steel Frame" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=80'" />
+            <div class="project-overlay">
+              <span class="project-status-badge completed-badge">✅ Completed</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h4 class="project-title">Residential Complex</h4>
+            <p class="project-desc">Steel frame structure with modern facade</p>
+            <div class="project-tags"><span class="ptag">Commercial</span><span class="ptag">Steel Frame</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ongoing Projects -->
+      <div class="projects-sub-header fade-up">
+        <h3 class="projects-sub-title"><span class="dot ongoing"></span> Ongoing Projects</h3>
+      </div>
+      <div class="projects-grid" id="ongoingProjectsGrid">
+        <div class="project-card fade-up">
+          <div class="project-img-wrap">
+            <img src="images/housing.jpg" alt="New Housing Units – Under Construction" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80'" />
+            <div class="project-overlay">
+              <span class="project-status-badge ongoing-badge">🔨 In Progress</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h4 class="project-title">New Housing Units</h4>
+            <p class="project-desc">Foundations &amp; plumbing in progress</p>
+            <div class="project-tags"><span class="ptag">Residential</span><span class="ptag">New Build</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Admin-Added Projects -->
+      <div id="adminProjectsSection" style="display:none;">
+        <div class="projects-sub-header fade-up">
+          <h3 class="projects-sub-title"><span class="dot admin"></span> More Projects</h3>
+        </div>
+        <div class="projects-grid" id="adminProjectsGrid"></div>
+      </div>
+
+      <!-- Testimonials -->
+      <div class="testimonials-section fade-up">
+        <div class="section-header">
+          <span class="section-tag">What Our Clients Say</span>
+          <h2 class="section-title">Testimonials</h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card fade-up">
+            <div class="quote-icon">"</div>
+            <p class="testimonial-text">We found Prabha Agencies extremely reliable. The materials were always delivered when promised, and the construction team respected our budget and timelines.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">RK</div>
+              <div>
+                <strong class="author-name">Rajesh Kumar</strong>
+                <span class="author-loc">Guduvanchery</span>
+              </div>
+            </div>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+          </div>
+          <div class="testimonial-card fade-up">
+            <div class="quote-icon">"</div>
+            <p class="testimonial-text">The interior design helped transform our home into a warm, inviting space. The finishing touches made all the difference.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AS</div>
+              <div>
+                <strong class="author-name">Anitha Suresh</strong>
+                <span class="author-loc">Chennai</span>
+              </div>
+            </div>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="section contact-section" id="contact">
+    <div class="contact-parallax"></div>
+    <div class="contact-overlay"></div>
+    <div class="container contact-content">
+      <div class="section-header fade-up">
+        <span class="section-tag light">Get In Touch</span>
+        <h2 class="section-title light">Let's Get Started</h2>
+        <div class="section-divider light"></div>
+      </div>
+      <p class="contact-desc fade-up">Have a project in mind? Want materials delivered fast? Reach out now for a free consultation or quote.</p>
+      <div class="contact-grid">
+        <div class="contact-info fade-left">
+          <div class="contact-detail">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <p>91, GST Road, Guduvanchery</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <p>9841037859 / 9380037859</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <strong>Working Hours</strong>
+              <p>Mon – Sat: 8:00 AM – 7:00 PM</p>
+            </div>
+          </div>
+          <div class="contact-btns">
+            <a href="tel:9841037859" class="btn btn-primary" id="callNowBtn">📞 Call Now</a>
+            <a href="#contact" class="btn btn-secondary" id="requestQuoteContactBtn" onclick="openQuoteForm()">📋 Request Quote</a>
+          </div>
+        </div>
+        <div class="contact-form-wrap fade-right">
+          <form class="contact-form" id="contactForm" onsubmit="submitContactForm(event)">
+            <h3 class="form-title">Send Us a Message</h3>
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="contactPhone">Phone Number</label>
+              <input type="tel" id="contactPhone" placeholder="Enter your phone number" required />
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" rows="4" placeholder="Tell us about your project…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message 🚀</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg viewBox="0 0 40 40" fill="none" width="36" height="36"><path d="M5 35L20 10L35 35H5Z" fill="#fff" opacity="0.9"/><rect x="14" y="22" width="12" height="13" fill="#1565C0"/><rect x="17" y="22" width="6" height="8" fill="#fff" opacity="0.6"/></svg>
+            <span>Prabha Agencies</span>
+          </div>
+          <p>Your trusted partner for construction materials and building services in Guduvanchery.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Materials Supply</a></li>
+            <li><a href="#services">Construction</a></li>
+            <li><a href="#services">Interior Design</a></li>
+            <li><a href="#services">Renovation</a></li>
+            <li><a href="#services">Consultation</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>📍 91, GST Road, Guduvanchery</p>
+          <p>📞 9841037859</p>
+          <p>📞 9380037859</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Prabha Agencies. All rights reserved. | Built with ❤️ for quality construction.</p>
+    </div>
+  </footer>
+
+  <!-- ========== ADMIN LOGIN MODAL ========== -->
+  <div class="modal-overlay" id="adminLoginModal" onclick="closeOnOverlay(event, 'adminLoginModal')">
+    <div class="modal admin-login-modal">
+      <button class="modal-close" onclick="closeAdminLogin()">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon">🔐</div>
+        <h2>Admin Login</h2>
+        <p>Enter credentials to access admin panel</p>
+      </div>
+      <form id="adminLoginForm" onsubmit="handleAdminLogin(event)">
+        <div class="form-group">
+          <label for="adminUser">Username</label>
+          <input type="text" id="adminUser" placeholder="Enter username" required autocomplete="username" />
+        </div>
+        <div class="form-group">
+          <label for="adminPass">Password</label>
+          <input type="password" id="adminPass" placeholder="Enter password" required autocomplete="current-password" />
+        </div>
+        <div class="login-error" id="loginError" style="display:none;">❌ Invalid credentials. Please try again.</div>
+        <button type="submit" class="btn btn-primary btn-full">Login to Admin Panel</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========== ADMIN PANEL MODAL ========== -->
+  <div class="modal-overlay" id="adminPanelModal" onclick="closeOnOverlay(event, 'adminPanelModal')">
+    <div class="modal admin-panel-modal">
+      <button class="modal-close" onclick="closeAdminPanel()">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon">⚙️</div>
+        <h2>Admin Panel</h2>
+        <p>Manage projects displayed on the website</p>
+      </div>
+      <div class="admin-tabs">
+        <button class="admin-tab active" onclick="switchTab('addProject')" id="tabAddProject">➕ Add Project</button>
+        <button class="admin-tab" onclick="switchTab('manageProjects')" id="tabManageProjects">📋 Manage Projects</button>
+      </div>
+      <div id="addProjectPane" class="admin-pane">
+        <form id="addProjectForm" onsubmit="handleAddProject(event)">
+          <div class="form-group">
+            <label for="projTitle">Project Title *</label>
+            <input type="text" id="projTitle" placeholder="e.g. Villa, Pallavaram" required />
+          </div>
+          <div class="form-group">
+            <label for="projDesc">Description *</label>
+            <textarea id="projDesc" rows="3" placeholder="Brief description of the project…" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="projStatus">Status</label>
+            <select id="projStatus">
+              <option value="completed">✅ Completed</option>
+              <option value="ongoing">🔨 Ongoing</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="projTags">Tags (comma separated)</label>
+            <input type="text" id="projTags" placeholder="e.g. Residential, 2BHK" />
+          </div>
+          <div class="form-group">
+            <label for="projImage">Project Image</label>
+            <div class="image-upload-area" id="imageUploadArea" onclick="document.getElementById('projImage').click()">
+              <div class="upload-placeholder" id="uploadPlaceholder">
+                <span class="upload-icon">📸</span>
+                <p>Click to upload image</p>
+                <span class="upload-hint">JPG, PNG, WEBP supported</span>
+              </div>
+              <img id="imagePreview" class="image-preview" alt="Preview" style="display:none;" />
+            </div>
+            <input type="file" id="projImage" accept="image/*" style="display:none;" onchange="handleImageUpload(event)" />
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">➕ Add Project to Website</button>
+        </form>
+      </div>
+      <div id="manageProjectsPane" class="admin-pane" style="display:none;">
+        <div id="adminProjectsList" class="admin-projects-list"></div>
+        <div id="noAdminProjects" class="no-projects-msg" style="display:none;">
+          <span>📂</span><p>No admin-added projects yet. Add one from the "Add Project" tab.</p>
+        </div>
+        <button class="btn btn-logout" onclick="adminLogout()">🚪 Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== QUOTE FORM MODAL ========== -->
+  <div class="modal-overlay" id="quoteModal" onclick="closeOnOverlay(event, 'quoteModal')">
+    <div class="modal quote-modal">
+      <button class="modal-close" onclick="closeModal('quoteModal')">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon">📋</div>
+        <h2>Request Free Quote</h2>
+        <p>Tell us about your project and we'll get back to you</p>
+      </div>
+      <form id="quoteForm" onsubmit="submitQuote(event)">
+        <div class="form-group">
+          <label for="quoteName">Your Name *</label>
+          <input type="text" id="quoteName" placeholder="Enter your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="quotePhone">Phone Number *</label>
+          <input type="tel" id="quotePhone" placeholder="Enter your phone number" required />
+        </div>
+        <div class="form-group">
+          <label for="quoteType">Project Type</label>
+          <select id="quoteType">
+            <option>New Home Construction</option>
+            <option>Renovation</option>
+            <option>Materials Supply</option>
+            <option>Interior Design</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="quoteDetails">Project Details *</label>
+          <textarea id="quoteDetails" rows="4" placeholder="Describe your project…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Submit Request 🚀</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========== SUCCESS TOAST ========== -->
+  <div class="toast" id="toast"></div>
+
+  <!-- ========== SCROLL TO TOP ========== -->
+  <button class="scroll-top" id="scrollTop" onclick="scrollToTop()" aria-label="Scroll to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
